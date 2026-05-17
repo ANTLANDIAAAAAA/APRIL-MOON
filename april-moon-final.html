@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="April Moon Avian Balance - Premium Bird Feeding Formula for Digestive Health, Weight Control & Liver Support">
+    <title>April Moon Avian Balance | Premium Bird Feed Formula</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e3a1f;
+            --secondary: #2d5016;
+            --accent: #f59e0b;
+            --light: #fef3c7;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --success: #10b981;
+            --white: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background: var(--white);
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 5%;
+            background: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .logo-main {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .logo-sub {
+            font-size: 0.75rem;
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-nav {
+            padding: 0.7rem 1.8rem;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+        }
+
+        .cta-nav:hover {
+            background: var(--accent);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            padding: 6rem 5%;
+            background: linear-gradient(135deg, var(--light) 0%, #fffaeb 100%);
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            animation: slideInLeft 0.8s ease-out;
+        }
+
+        .hero-tagline {
+            font-size: 1.3rem;
+            color: var(--accent);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 1.5rem;
+            animation: slideInLeft 0.8s ease-out 0.1s both;
+        }
+
+        .hero-content p {
+            font-size: 1.05rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+            animation: slideInLeft 0.8s ease-out 0.2s both;
+        }
+
+        .hero-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            margin-bottom: 2rem;
+            animation: slideInLeft 0.8s ease-out 0.3s both;
+        }
+
+        .benefit-line {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .benefit-line::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .hero-image {
+            position: relative;
+            animation: slideInRight 0.8s ease-out;
+        }
+
+        .hero-image-placeholder {
+            width: 100%;
+            height: 420px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--accent) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-image-placeholder::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            animation: float 20s infinite linear;
+        }
+
+        .hero-image-placeholder span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 1.2rem;
+            animation: slideInLeft 0.8s ease-out 0.4s both;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent);
+            color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 6rem 5%;
+            background: var(--bg-light);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            padding: 2.5rem;
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            border-top: 4px solid var(--accent);
+        }
+
+        .feature-card:nth-child(1) { animation-delay: 0s; }
+        .feature-card:nth-child(2) { animation-delay: 0.1s; }
+        .feature-card:nth-child(3) { animation-delay: 0.2s; }
+        .feature-card:nth-child(4) { animation-delay: 0.3s; }
+        .feature-card:nth-child(5) { animation-delay: 0.4s; }
+        .feature-card:nth-child(6) { animation-delay: 0.5s; }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 5%;
+            background: var(--white);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-image {
+            height: 400px;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .about-text p {
+            font-size: 1rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .highlight {
+            padding: 1.5rem;
+            background: var(--light);
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .highlight h4 {
+            color: var(--primary);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0;
+        }
+
+        /* Ingredients Section */
+        .ingredients {
+            padding: 6rem 5%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+        }
+
+        .ingredients .section-title {
+            color: var(--white);
+        }
+
+        .ingredients .section-subtitle {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .ingredient-item {
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            border: 2px solid var(--accent);
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .ingredient-item:nth-child(n) {
+            animation-delay: 0.1s;
+        }
+
+        .ingredient-item h4 {
+            color: var(--light);
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .ingredient-item p {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.7;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 6rem 5%;
+            background: var(--bg-light);
+        }
+
+        .benefits-list {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2.5rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 1.5rem;
+            padding: 2rem;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        .benefit-item:nth-child(n) {
+            animation-delay: 0.1s;
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .benefit-item p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 6rem 5%;
+            background: var(--white);
+        }
+
+        .pricing-container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            padding: 3rem;
+            background: linear-gradient(135deg, var(--light) 0%, #fffaeb 100%);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 3px solid var(--accent);
+        }
+
+        .pricing-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .price {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--accent);
+            margin: 1.5rem 0;
+        }
+
+        .price-note {
+            font-size: 1rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+
+        .price-features {
+            list-style: none;
+            margin-bottom: 2.5rem;
+            text-align: left;
+        }
+
+        .price-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            font-size: 1rem;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .price-features li::before {
+            content: '✓ ';
+            color: var(--success);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-right: 0.8rem;
+        }
+
+        .price-features li:last-child {
+            border-bottom: none;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 5%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+        }
+
+        .contact .section-title {
+            color: var(--white);
+        }
+
+        .contact-content {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-item h3 {
+            margin-bottom: 0.3rem;
+            font-weight: 700;
+        }
+
+        .contact-item p {
+            color: rgba(255,255,255,0.9);
+            font-size: 0.95rem;
+        }
+
+        .contact-item a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .contact-item a:hover {
+            color: var(--white);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            margin-bottom: 0.5rem;
+            color: var(--light);
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 0.9rem;
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.1);
+            color: var(--white);
+            transition: all 0.3s;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f1f10;
+            color: var(--white);
+            padding: 3.5rem 5%;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto 2.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: var(--light);
+            font-weight: 800;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Animations */
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                flex-wrap: wrap;
+                padding: 1rem 5%;
+            }
+
+            .nav-links {
+                gap: 1.2rem;
+                font-size: 0.85rem;
+                order: 3;
+                width: 100%;
+                margin-top: 1rem;
+            }
+
+            .logo-main {
+                font-size: 1.1rem;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 3rem 5%;
+                gap: 2rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-tagline {
+                font-size: 1rem;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-image-placeholder {
+                height: 300px;
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-image {
+                height: 300px;
+            }
+
+            .about-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .ingredients-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .benefits-list {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-section a {
+                display: inline-block;
+                margin: 0 0.5rem 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo-container">
+            <span class="logo-icon">🐦</span>
+            <div class="logo-text">
+                <div class="logo-main">APRIL MOON</div>
+                <div class="logo-sub">Avian Balance</div>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#ingredients">Ingredients</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="cta-nav">Order Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Healthy Birds, Balanced Living</h1>
+            <div class="hero-tagline">Digestive Health • Weight Control • Liver Support</div>
+            <p>April Moon Avian Balance is a specialized, science-based dietary formula designed for birds suffering from obesity, liver stress, seed diet imbalance, poor digestion, and related health issues.</p>
+            <div class="hero-benefits">
+                <div class="benefit-line">Improves digestion and gut health</div>
+                <div class="benefit-line">Reduces excess weight naturally</div>
+                <div class="benefit-line">Supports liver function</div>
+                <div class="benefit-line">Made with premium natural ingredients</div>
+            </div>
+            <div class="buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Order Now - ₱299</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('benefits').scrollIntoView({behavior: 'smooth'})">Learn More</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-placeholder">
+                <span>🌿</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="benefits">
+        <h2 class="section-title">Why Choose April Moon?</h2>
+        <p class="section-subtitle">Science-backed formula with premium ingredients</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚖️</div>
+                <h3>Weight Management</h3>
+                <p>Specially formulated with low-fat ingredients including sorghum and safflower seeds to help birds achieve and maintain healthy weight naturally.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🫀</div>
+                <h3>Liver Support</h3>
+                <p>Designed to support liver health and overall organ function with carefully selected nutritious ingredients.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Cleaner Droppings</h3>
+                <p>Reduces smelly poop with natural prebiotics and soluble fiber like green saba and barley.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🦅</div>
+                <h3>Vibrant Feathers</h3>
+                <p>Rich in vitamin E and omega fatty acids from peanuts and safflower seeds for beautiful, shiny feathers.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔄</div>
+                <h3>Better Digestion</h3>
+                <p>Premium blend of grains and legumes with prebiotics and fiber supports optimal digestive health and nutrient absorption.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💚</div>
+                <h3>Overall Vitality</h3>
+                <p>100% natural ingredients formulated to enhance energy levels, immunity, and overall bird wellness.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="about-content">
+            <div class="about-image">🥗</div>
+            <div class="about-text">
+                <h2>Premium Bird Nutrition</h2>
+                <p>April Moon Avian Balance is a specialized dietary formula developed specifically for birds with digestive challenges and weight management needs. Every ingredient is carefully selected for its nutritional benefits and health-promoting properties.</p>
+                <p>Our formula addresses the most common bird health issues: obesity, liver stress, seed diet imbalance, poor digestion, and excessive odor from droppings.</p>
+                <div class="about-highlights">
+                    <div class="highlight">
+                        <h4>Natural Prebiotic</h4>
+                        <p>Green saba (banana) naturally improves gut bacteria and digestion</p>
+                    </div>
+                    <div class="highlight">
+                        <h4>Low-Fat Formula</h4>
+                        <p>Ideal for weight control and obesity management</p>
+                    </div>
+                    <div class="highlight">
+                        <h4>Rich in Fiber</h4>
+                        <p>Soluble fiber reduces digestive odor and supports health</p>
+                    </div>
+                    <div class="highlight">
+                        <h4>Premium Ingredients</h4>
+                        <p>100% natural grains, legumes, seeds, and fruits</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section class="ingredients" id="ingredients">
+        <h2 class="section-title">Premium Ingredients</h2>
+        <p class="section-subtitle">Carefully selected for maximum health benefits</p>
+        <div class="ingredients-grid">
+            <div class="ingredient-item">
+                <h4>🍌 Green Saba (Banana)</h4>
+                <p>Natural prebiotic that reduces odor, boosts digestion and gut bacteria health. Rich in potassium for heart and muscle function.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🌾 Wheat & Sorghum</h4>
+                <p>High in digestible carbohydrates and fiber for sustained energy. Sorghum is low-fat and ideal for weight control with antioxidants for immune health.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🌾 Barley & Whole Oats</h4>
+                <p>Helps regulate digestion with slow sugar release. Rich in beta-glucan fiber that reduces digestive odor and stabilizes blood sugar.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🫘 Vetch & Tapilan</h4>
+                <p>Protein-rich legumes supporting muscle maintenance and lean body condition. Contains minerals for strong feathers and improved gut health.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🥜 Peanuts</h4>
+                <p>Provides healthy fats for energy in controlled amounts. Contains vitamin E for skin and feather condition, enhances palatability.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🌱 Green Peas & White Peas</h4>
+                <p>High protein vegetables for muscle support. Contains lutein for eye health and excellent natural vitamins and minerals.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🌽 Whole Corn & Maple Peas</h4>
+                <p>Natural carbohydrates and energy source. Powerhouse of amino acids, helps with feather regeneration.</p>
+            </div>
+            <div class="ingredient-item">
+                <h4>🌻 Safflower Seeds & Dun Peas</h4>
+                <p>Low saturated fat supporting weight management with omega fatty acids for shiny feathers. Slow-digesting carbs for stable energy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <h2 class="section-title">Health Benefits</h2>
+        <p class="section-subtitle">Complete transformation for your birds</p>
+        <div class="benefits-list">
+            <div class="benefit-item">
+                <div class="benefit-icon">⚖️</div>
+                <div>
+                    <h3>Reduces Excess Fat</h3>
+                    <p>Low-fat formula specifically designed for weight management and obesity reduction</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">❤️</div>
+                <div>
+                    <h3>Supports Liver Health</h3>
+                    <p>Promotes overall organ vitality and proper liver function</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">✨</div>
+                <div>
+                    <h3>Improves Feathers</h3>
+                    <p>Results in beautiful, shiny, vibrant feather condition</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">🔄</div>
+                <div>
+                    <h3>Strengthens Digestion</h3>
+                    <p>Prebiotics and fiber work together for optimal gut health and nutrient absorption</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">😊</div>
+                <div>
+                    <h3>Reduces Odor</h3>
+                    <p>Cleaner, healthier droppings with reduced smelly poop issues</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">⚡</div>
+                <div>
+                    <h3>Enhances Vitality</h3>
+                    <p>Overall energy improvement and comprehensive wellness for happy, healthy birds</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <h2 class="section-title">Premium Bird Nutrition</h2>
+        <div class="pricing-container">
+            <div class="pricing-card">
+                <h3>April Moon Avian Balance</h3>
+                <div class="price">₱299</div>
+                <div class="price-note">per 500g premium container</div>
+                <ul class="price-features">
+                    <li>500g Premium Bird Feed Formula</li>
+                    <li>All Natural Ingredients</li>
+                    <li>Digestive Support Blend</li>
+                    <li>Weight Control Formula</li>
+                    <li>Liver Health Support</li>
+                    <li>Improved Feather Health</li>
+                    <li>Reduced Odor Benefits</li>
+                    <li>Enhanced Overall Vitality</li>
+                </ul>
+                <button class="btn btn-primary" style="width: 100%;" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get Your April Moon Today</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3 style="font-size: 1.3rem; margin-bottom: 1.5rem;">Contact Information</h3>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@aprilmoon.com">info@aprilmoon.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div>
+                        <h3>Phone / WhatsApp</h3>
+                        <p><a href="tel:+639123456789">+63 912 345 6789</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Philippines</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div>
+                        <h3>Availability</h3>
+                        <p>Monday - Sunday, 8 AM - 6 PM</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+63 9XX XXX XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message / Inquiry</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your birds and any questions..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>April Moon</h4>
+                <ul>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#ingredients">Ingredients</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#ingredients">Ingredient Details</a></li>
+                    <li><a href="#benefits">Health Benefits</a></li>
+                    <li><a href="#contact">Order Now</a></li>
+                    <li><a href="#contact">Customer Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#contact">About Us</a></li>
+                    <li><a href="#contact">Customer Reviews</a></li>
+                    <li><a href="#contact">Shipping Info</a></li>
+                    <li><a href="#contact">Return Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 April Moon Avian Balance. All rights reserved. | Premium Bird Nutrition for Healthy, Happy Birds.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            const subject = "April Moon Order Inquiry from " + name;
+            const body = "Name: " + name + "\nEmail: " + email + "\nPhone: " + phone + "\n\nMessage:\n" + message;
+            window.location.href = "mailto:info@aprilmoon.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+            
+            event.target.reset();
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
